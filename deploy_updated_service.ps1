@@ -28,7 +28,7 @@ Write-Host "Active directory group found: [" $adGroup.distinguishedName "]."
 
 ### Get computer members of group
 Write-Host "Looking up members of group..."
-$filter = "(&amp;(objectCategory=computer)(memberOf=" + $adGroup.distinguishedName + "))"
+$filter = "(&(objectCategory=computer)(memberOf=" + $adGroup.distinguishedName + "))"
 $search = New-Object System.DirectoryServices.DirectorySearcher($filter)
 [void]$search.PropertiesToLoad.Add("dNSHostName")
 $members = $search.FindAll() 
