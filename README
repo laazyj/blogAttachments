@@ -1,1 +1,11 @@
-File attachments for http://jasonduffett.net/
+File attachments for https://jasonduffett.net/
+
+Each article includes its script in full:
+
+deploy_updated_service.ps1
+  TeamCity: deploy to an Active Directory group
+  https://jasonduffett.net/tech/teamcity-deploy-software-to-active-directory-group/
+
+esxi_iscsi_configuration.ps1
+  Recommended iSCSI configuration for VMware ESXi
+  https://jasonduffett.net/tech/iscsi-configuration-for-vmware-esxi/
