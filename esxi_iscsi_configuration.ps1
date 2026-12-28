@@ -2,7 +2,7 @@
 if ((Get-PSSnapin | Where-Object { $_.Name -eq "VMware.VimAutomation.Core" }) -eq $null) { Add-PSSnapin VMware.VimAutomation.Core }
 
 ### iSCSI Configuration ###
-$Script:hostName = "esx01.mynetwork.co.uk" #Read-Host "Enter the name or IP of the ESXi host to configure"
+$Script:hostName = "esx01.mynetwork.co.uk"
 $iscsiSwitchName = "vSwitchiSCSI"
 $iscsiIps = @("192.168.130.101", "192.168.131.101")
 $iscsiNics = @("vmnic1", "vmnic2")
